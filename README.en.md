@@ -1,5 +1,7 @@
 # project-governance
 
+[Download skill · v2.2.0](https://github.com/moondinner/project-governance/releases/download/v2.2.0/project-governance-2.2.0.zip)
+
 [中文](README.md) · [MIT](LICENSE)
 
 A Chinese-language Codex skill for repository-local project handoffs. Track tasks, decisions, evidence, and human reviews across sessions. Python 3.9+ standard library. Git is needed for the complete test suite, commit checks, and quarantine eligibility.

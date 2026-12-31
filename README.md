@@ -1,5 +1,7 @@
 # project-governance
 
+[下载技能包 · v2.2.0](https://github.com/moondinner/project-governance/releases/download/v2.2.0/project-governance-2.2.0.zip)
+
 [English](README.en.md) · [MIT](LICENSE) · [协作指南](skills/project-governance/assets/GUIDE.md) · [文件管理](skills/project-governance/assets/FILES.md)
 
 一个面向 Codex 的中文技能，让下次接手项目的开发者或 AI 能从仓库里找到当前任务、已做的决定、验证证据和下一步。运行脚本只依赖 Python 3.9+ 标准库。完整测试、版本关联和文件隔离检查需要 Git。
