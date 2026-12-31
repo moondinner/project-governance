@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用工程管理"
+  short_description: "为新旧项目初始化仓库内工程管理，支持任务追踪、验证、接力与回退"
+  default_prompt: "使用 $project-governance 为当前项目初始化工程管理并验证可接手。"

@@ -1,0 +1,12 @@
+{
+  "version": "2.2",
+  "roots": {
+    "L0": ["assets", "resources", "data", "originals"],
+    "L1": ["src", "apps", "tests", "docs", "scripts", "config", "releases", "archive", "tools", "pipelines"],
+    "L2": ["experiments", "output", "build", "dist"],
+    "L3": ["cache", ".cache", "__pycache__", ".ruff_cache"],
+    "L4": ["temp", "tmp"]
+  },
+  "watch": ["releases"],
+  "records": {}
+}
